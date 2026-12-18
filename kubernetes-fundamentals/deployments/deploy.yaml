@@ -19,6 +19,12 @@ spec:
           name: httpd
           command: ["/bin/bash", "-c"]
           args: ["sleep 5; exit 1"]
+          # envFrom:
+          #   - configMapRef:
+          #       name: configmap
+          #   - secretRef:
+          #       name: secret
+
   strategy:
     type: RollingUpdate
     rollingUpdate:
